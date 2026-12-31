@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The same in dark. Android picks this file automatically when dark mode is on. -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="page">#111418</color>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/page</item>
+        <!-- Android 12 and newer show the app icon while the app starts. In dark mode they would leave out
+             its white background, and then the dark clock hands would hardly be visible. -->
+        <item name="android:windowSplashScreenIconBackgroundColor" tools:targetApi="31">@android:color/white</item>
+    </style>
+</resources>

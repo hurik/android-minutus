@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Japanese has no plural, so there is only "other" -->
+<resources>
+    <string name="timer">タイマー</string>
+    <string name="stopwatch">ストップウォッチ</string>
+    <string name="start">スタート</string>
+    <string name="pause">一時停止</string>
+    <string name="reset">リセット</string>
+    <string name="delete">削除</string>
+    <string name="shortcut_hint">長押しで設定中の時間を保存</string>
+    <string name="elapsed_time">経過時間</string>
+    <string name="time_left">残り時間</string>
+    <string name="speak">時間の読み上げ</string>
+    <string name="beep">ビープ音</string>
+    <string name="language">言語</string>
+    <string name="off">オフ</string>
+    <string name="every_seconds">%d秒ごと</string>
+    <string name="every_minute">毎分</string>
+    <string name="every_minutes">%d分ごと</string>
+    <string name="voice">声</string>
+    <string name="default_voice">標準</string>
+    <string name="test">試聴</string>
+    <string name="sound">音色</string>
+    <string name="sound_beep">ビープ</string>
+    <string name="sound_bell">ベル</string>
+    <string name="sound_ding">チン</string>
+    <string name="sound_wood">木の音</string>
+    <string name="sound_digital">デジタル</string>
+    <string name="pitch">音の高さ</string>
+    <string name="pitch_very_low">とても低い</string>
+    <string name="pitch_low">低い</string>
+    <string name="pitch_medium">中くらい</string>
+    <string name="pitch_high">高い</string>
+    <string name="pitch_very_high">とても高い</string>
+    <string name="count">回数</string>
+    <string name="no_voice">この言語の音声はインストールされていません。</string>
+    <string name="about">%s について</string>
+    <string name="version">バージョン %s</string>
+    <string name="made_by">作者：%s</string>
+    <string name="made_with_ai">AI を使って作りました</string>
+    <string name="license">GPL 3.0 ライセンスの自由ソフトウェア</string>
+    <string name="back">戻る</string>
+
+    <!-- The following texts are spoken, for example "one hour and 15 minutes left" -->
+    <plurals name="hours">
+        <item quantity="other">%d時間</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d分</item>
+    </plurals>
+    <string name="hours_and_minutes">%1$s%2$s</string>
+    <string name="left">残り%s</string>
+    <string name="finished">時間になりました</string>
+</resources>

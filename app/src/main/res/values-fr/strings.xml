@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- French ("one" is also used for 0 here, that is why it contains %d) -->
+<resources>
+    <string name="timer">Minuteur</string>
+    <string name="stopwatch">Chronomètre</string>
+    <string name="start">Démarrer</string>
+    <string name="pause">Pause</string>
+    <string name="reset">Réinitialiser</string>
+    <string name="delete">Effacer</string>
+    <string name="shortcut_hint">Appui long pour enregistrer la durée choisie</string>
+    <string name="elapsed_time">Temps écoulé</string>
+    <string name="time_left">Temps restant</string>
+    <string name="speak">Annoncer le temps</string>
+    <string name="beep">Bip</string>
+    <string name="language">Langue</string>
+    <string name="off">Désactivé</string>
+    <string name="every_seconds">Toutes les %d secondes</string>
+    <string name="every_minute">Chaque minute</string>
+    <string name="every_minutes">Toutes les %d minutes</string>
+    <string name="voice">Voix</string>
+    <string name="default_voice">Par défaut</string>
+    <string name="test">Tester</string>
+    <string name="sound">Son</string>
+    <string name="sound_beep">Bip</string>
+    <string name="sound_bell">Cloche</string>
+    <string name="sound_ding">Ding</string>
+    <string name="sound_wood">Bois</string>
+    <string name="sound_digital">Numérique</string>
+    <string name="pitch">Hauteur</string>
+    <string name="pitch_very_low">Très grave</string>
+    <string name="pitch_low">Grave</string>
+    <string name="pitch_medium">Médium</string>
+    <string name="pitch_high">Aigu</string>
+    <string name="pitch_very_high">Très aigu</string>
+    <string name="count">Nombre</string>
+    <string name="no_voice">Aucune voix n\'est installée pour cette langue.</string>
+    <string name="about">À propos de %s</string>
+    <string name="version">Version %s</string>
+    <string name="made_by">Par %s</string>
+    <string name="made_with_ai">Créée avec l’IA</string>
+    <string name="license">Logiciel libre sous licence GPL 3.0</string>
+    <string name="back">Retour</string>
+
+    <!-- The following texts are spoken, for example "one hour and 15 minutes left" -->
+    <plurals name="hours">
+        <item quantity="one">%d heure</item>
+        <item quantity="other">%d heures</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <string name="hours_and_minutes">%1$s et %2$s</string>
+    <string name="left">Il reste %s</string>
+    <string name="finished">Le temps est écoulé</string>
+</resources>

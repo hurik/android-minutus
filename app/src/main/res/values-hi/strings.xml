@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hindi -->
+<resources>
+    <string name="timer">टाइमर</string>
+    <string name="stopwatch">स्टॉपवॉच</string>
+    <string name="start">शुरू करें</string>
+    <string name="pause">रोकें</string>
+    <string name="reset">रीसेट करें</string>
+    <string name="delete">मिटाएं</string>
+    <string name="shortcut_hint">सेट किया गया समय सेव करने के लिए दबाकर रखें</string>
+    <string name="elapsed_time">बीता समय</string>
+    <string name="time_left">बाकी समय</string>
+    <string name="speak">समय बताएं</string>
+    <string name="beep">बीप</string>
+    <string name="language">भाषा</string>
+    <string name="off">बंद</string>
+    <string name="every_seconds">हर %d सेकंड</string>
+    <string name="every_minute">हर मिनट</string>
+    <string name="every_minutes">हर %d मिनट</string>
+    <string name="voice">आवाज़</string>
+    <string name="default_voice">डिफ़ॉल्ट</string>
+    <string name="test">टेस्ट</string>
+    <string name="sound">ध्वनि</string>
+    <string name="sound_beep">बीप</string>
+    <string name="sound_bell">घंटी</string>
+    <string name="sound_ding">डिंग</string>
+    <string name="sound_wood">लकड़ी</string>
+    <string name="sound_digital">डिजिटल</string>
+    <string name="pitch">सुर</string>
+    <string name="pitch_very_low">बहुत नीचा</string>
+    <string name="pitch_low">नीचा</string>
+    <string name="pitch_medium">मध्यम</string>
+    <string name="pitch_high">ऊँचा</string>
+    <string name="pitch_very_high">बहुत ऊँचा</string>
+    <string name="count">संख्या</string>
+    <string name="no_voice">इस भाषा के लिए कोई आवाज़ इंस्टॉल नहीं है।</string>
+    <string name="about">%s के बारे में</string>
+    <string name="version">वर्शन %s</string>
+    <string name="made_by">निर्माता: %s</string>
+    <string name="made_with_ai">AI की मदद से बनाया गया</string>
+    <string name="license">GPL 3.0 लाइसेंस के तहत मुक्त सॉफ़्टवेयर</string>
+    <string name="back">वापस जाएं</string>
+
+    <!-- The following texts are spoken, for example "one hour and 15 minutes left" -->
+    <plurals name="hours">
+        <item quantity="one">%d घंटा</item>
+        <item quantity="other">%d घंटे</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d मिनट</item>
+        <item quantity="other">%d मिनट</item>
+    </plurals>
+    <string name="hours_and_minutes">%1$s %2$s</string>
+    <string name="left">%s बाकी</string>
+    <string name="finished">समय समाप्त</string>
+</resources>

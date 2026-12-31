@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Turkish -->
+<resources>
+    <string name="timer">Zamanlayıcı</string>
+    <string name="stopwatch">Kronometre</string>
+    <string name="start">Başlat</string>
+    <string name="pause">Duraklat</string>
+    <string name="reset">Sıfırla</string>
+    <string name="delete">Sil</string>
+    <string name="shortcut_hint">Ayarlanan süreyi kaydetmek için basılı tutun</string>
+    <string name="elapsed_time">Geçen süre</string>
+    <string name="time_left">Kalan süre</string>
+    <string name="speak">Süreyi söyle</string>
+    <string name="beep">Bip sesi</string>
+    <string name="language">Dil</string>
+    <string name="off">Kapalı</string>
+    <string name="every_seconds">%d saniyede bir</string>
+    <string name="every_minute">Her dakika</string>
+    <string name="every_minutes">%d dakikada bir</string>
+    <string name="voice">Ses</string>
+    <string name="default_voice">Varsayılan</string>
+    <string name="test">Dene</string>
+    <string name="sound">Tını</string>
+    <string name="sound_beep">Bip</string>
+    <string name="sound_bell">Çan</string>
+    <string name="sound_ding">Ding</string>
+    <string name="sound_wood">Ahşap</string>
+    <string name="sound_digital">Dijital</string>
+    <string name="pitch">Ton</string>
+    <string name="pitch_very_low">Çok pes</string>
+    <string name="pitch_low">Pes</string>
+    <string name="pitch_medium">Orta</string>
+    <string name="pitch_high">Tiz</string>
+    <string name="pitch_very_high">Çok tiz</string>
+    <string name="count">Adet</string>
+    <string name="no_voice">Bu dil için yüklü bir ses yok.</string>
+    <string name="about">%s hakkında</string>
+    <string name="version">Sürüm %s</string>
+    <string name="made_by">Geliştiren: %s</string>
+    <string name="made_with_ai">Yapay zekâ ile yapıldı</string>
+    <string name="license">GPL 3.0 lisanslı özgür yazılım</string>
+    <string name="back">Geri</string>
+
+    <!-- The following texts are spoken, for example "one hour and 15 minutes left" -->
+    <plurals name="hours">
+        <item quantity="one">%d saat</item>
+        <item quantity="other">%d saat</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d dakika</item>
+        <item quantity="other">%d dakika</item>
+    </plurals>
+    <string name="hours_and_minutes">%1$s %2$s</string>
+    <string name="left">%s kaldı</string>
+    <string name="finished">Süre doldu</string>
+</resources>

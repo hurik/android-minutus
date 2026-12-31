@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spanish -->
+<resources>
+    <string name="timer">Temporizador</string>
+    <string name="stopwatch">Cronómetro</string>
+    <string name="start">Iniciar</string>
+    <string name="pause">Pausar</string>
+    <string name="reset">Restablecer</string>
+    <string name="delete">Borrar</string>
+    <string name="shortcut_hint">Mantén pulsado para guardar el tiempo elegido</string>
+    <string name="elapsed_time">Tiempo transcurrido</string>
+    <string name="time_left">Tiempo restante</string>
+    <string name="speak">Anunciar el tiempo</string>
+    <string name="beep">Pitido</string>
+    <string name="language">Idioma</string>
+    <string name="off">Desactivado</string>
+    <string name="every_seconds">Cada %d segundos</string>
+    <string name="every_minute">Cada minuto</string>
+    <string name="every_minutes">Cada %d minutos</string>
+    <string name="voice">Voz</string>
+    <string name="default_voice">Predeterminada</string>
+    <string name="test">Probar</string>
+    <string name="sound">Sonido</string>
+    <string name="sound_beep">Pitido</string>
+    <string name="sound_bell">Campana</string>
+    <string name="sound_ding">Ding</string>
+    <string name="sound_wood">Madera</string>
+    <string name="sound_digital">Digital</string>
+    <string name="pitch">Tono</string>
+    <string name="pitch_very_low">Muy grave</string>
+    <string name="pitch_low">Grave</string>
+    <string name="pitch_medium">Medio</string>
+    <string name="pitch_high">Agudo</string>
+    <string name="pitch_very_high">Muy agudo</string>
+    <string name="count">Cantidad</string>
+    <string name="no_voice">No hay ninguna voz instalada para este idioma.</string>
+    <string name="about">Acerca de %s</string>
+    <string name="version">Versión %s</string>
+    <string name="made_by">Por %s</string>
+    <string name="made_with_ai">Hecha con IA</string>
+    <string name="license">Software libre bajo la licencia GPL 3.0</string>
+    <string name="back">Atrás</string>
+
+    <!-- The following texts are spoken, for example "one hour and 15 minutes left" -->
+    <plurals name="hours">
+        <item quantity="one">una hora</item>
+        <item quantity="other">%d horas</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">un minuto</item>
+        <item quantity="other">%d minutos</item>
+    </plurals>
+    <string name="hours_and_minutes">%1$s y %2$s</string>
+    <string name="left">Tiempo restante: %s</string>
+    <string name="finished">Se acabó el tiempo</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Portuguese ("one" is also used for 0 here, that is why it contains %d) -->
+<resources>
+    <string name="timer">Temporizador</string>
+    <string name="stopwatch">Cronômetro</string>
+    <string name="start">Iniciar</string>
+    <string name="pause">Pausar</string>
+    <string name="reset">Zerar</string>
+    <string name="delete">Apagar</string>
+    <string name="shortcut_hint">Toque e segure para salvar o tempo definido</string>
+    <string name="elapsed_time">Tempo decorrido</string>
+    <string name="time_left">Tempo restante</string>
+    <string name="speak">Anunciar o tempo</string>
+    <string name="beep">Bipe</string>
+    <string name="language">Idioma</string>
+    <string name="off">Desativado</string>
+    <string name="every_seconds">A cada %d segundos</string>
+    <string name="every_minute">A cada minuto</string>
+    <string name="every_minutes">A cada %d minutos</string>
+    <string name="voice">Voz</string>
+    <string name="default_voice">Padrão</string>
+    <string name="test">Testar</string>
+    <string name="sound">Som</string>
+    <string name="sound_beep">Bipe</string>
+    <string name="sound_bell">Sino</string>
+    <string name="sound_ding">Ding</string>
+    <string name="sound_wood">Madeira</string>
+    <string name="sound_digital">Digital</string>
+    <string name="pitch">Tom</string>
+    <string name="pitch_very_low">Muito grave</string>
+    <string name="pitch_low">Grave</string>
+    <string name="pitch_medium">Médio</string>
+    <string name="pitch_high">Agudo</string>
+    <string name="pitch_very_high">Muito agudo</string>
+    <string name="count">Quantidade</string>
+    <string name="no_voice">Nenhuma voz instalada para este idioma.</string>
+    <string name="about">Sobre o %s</string>
+    <string name="version">Versão %s</string>
+    <string name="made_by">Por %s</string>
+    <string name="made_with_ai">Feito com IA</string>
+    <string name="license">Software livre sob a licença GPL 3.0</string>
+    <string name="back">Voltar</string>
+
+    <!-- The following texts are spoken, for example "one hour and 15 minutes left" -->
+    <plurals name="hours">
+        <item quantity="one">%d hora</item>
+        <item quantity="other">%d horas</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d minuto</item>
+        <item quantity="other">%d minutos</item>
+    </plurals>
+    <string name="hours_and_minutes">%1$s e %2$s</string>
+    <string name="left">Tempo restante: %s</string>
+    <string name="finished">O tempo acabou</string>
+</resources>

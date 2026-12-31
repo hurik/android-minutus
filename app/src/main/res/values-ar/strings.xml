@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic has separate forms for 0, 1, 2, 3 to 10 and 11 to 99 -->
+<resources>
+    <string name="timer">المؤقت</string>
+    <string name="stopwatch">ساعة الإيقاف</string>
+    <string name="start">بدء</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="reset">إعادة ضبط</string>
+    <string name="delete">حذف</string>
+    <string name="shortcut_hint">اضغط مطولاً لحفظ الوقت المحدد</string>
+    <string name="elapsed_time">الوقت المنقضي</string>
+    <string name="time_left">الوقت المتبقي</string>
+    <string name="speak">إعلان الوقت</string>
+    <string name="beep">صوت تنبيه</string>
+    <string name="language">اللغة</string>
+    <string name="off">إيقاف</string>
+    <string name="every_seconds">كل %d ث</string>
+    <string name="every_minute">كل دقيقة</string>
+    <string name="every_minutes">كل %d د</string>
+    <string name="voice">الصوت</string>
+    <string name="default_voice">الافتراضي</string>
+    <string name="test">تجربة</string>
+    <string name="sound">النغمة</string>
+    <string name="sound_beep">صفير</string>
+    <string name="sound_bell">جرس</string>
+    <string name="sound_ding">رنين</string>
+    <string name="sound_wood">خشب</string>
+    <string name="sound_digital">رقمي</string>
+    <string name="pitch">طبقة الصوت</string>
+    <string name="pitch_very_low">منخفضة جدًا</string>
+    <string name="pitch_low">منخفضة</string>
+    <string name="pitch_medium">متوسطة</string>
+    <string name="pitch_high">حادة</string>
+    <string name="pitch_very_high">حادة جدًا</string>
+    <string name="count">العدد</string>
+    <string name="no_voice">لا يوجد صوت مثبت لهذه اللغة.</string>
+    <string name="about">حول %s</string>
+    <string name="version">الإصدار %s</string>
+    <string name="made_by">من تطوير %s</string>
+    <string name="made_with_ai">صُنع بمساعدة الذكاء الاصطناعي</string>
+    <string name="license">برنامج حر بموجب رخصة GPL 3.0</string>
+    <string name="back">رجوع</string>
+
+    <!-- The following texts are spoken, for example "one hour and 15 minutes left" -->
+    <plurals name="hours">
+        <item quantity="zero">%d ساعة</item>
+        <item quantity="one">ساعة واحدة</item>
+        <item quantity="two">ساعتان</item>
+        <item quantity="few">%d ساعات</item>
+        <item quantity="many">%d ساعة</item>
+        <item quantity="other">%d ساعة</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="zero">%d دقيقة</item>
+        <item quantity="one">دقيقة واحدة</item>
+        <item quantity="two">دقيقتان</item>
+        <item quantity="few">%d دقائق</item>
+        <item quantity="many">%d دقيقة</item>
+        <item quantity="other">%d دقيقة</item>
+    </plurals>
+    <string name="hours_and_minutes">%1$s و%2$s</string>
+    <string name="left">المتبقي %s</string>
+    <string name="finished">انتهى الوقت</string>
+</resources>

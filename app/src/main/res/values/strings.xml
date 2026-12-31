@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English. This folder without a language code is the default if a language lacks a text. -->
+<!-- "plurals" are texts with a singular and a plural form. %d is replaced by the number. -->
+<resources>
+    <!-- From Latin "minutus", the origin of the word "minute". The name is the same in every language. -->
+    <string name="app_name" translatable="false">Minutus</string>
+    <!-- Shown on the info page -->
+    <string name="author" translatable="false">Andreas Giemza</string>
+    <string name="repository" translatable="false">https://github.com/hurik/android-minutus</string>
+    <string name="timer">Timer</string>
+    <string name="stopwatch">Stopwatch</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="reset">Reset</string>
+    <string name="delete">Delete</string>
+    <string name="shortcut_hint">Hold to save the time above</string>
+    <string name="elapsed_time">Elapsed time</string>
+    <string name="time_left">Time left</string>
+    <string name="speak">Announce time</string>
+    <string name="beep">Beep</string>
+    <string name="language">Language</string>
+    <string name="off">Off</string>
+    <string name="every_seconds">Every %d seconds</string>
+    <string name="every_minute">Every minute</string>
+    <string name="every_minutes">Every %d minutes</string>
+    <string name="voice">Voice</string>
+    <string name="default_voice">Default</string>
+    <string name="test">Test</string>
+    <string name="sound">Sound</string>
+    <string name="sound_beep">Beep</string>
+    <string name="sound_bell">Bell</string>
+    <string name="sound_ding">Ding</string>
+    <string name="sound_wood">Wood</string>
+    <string name="sound_digital">Digital</string>
+    <string name="pitch">Pitch</string>
+    <string name="pitch_very_low">Very low</string>
+    <string name="pitch_low">Low</string>
+    <string name="pitch_medium">Medium</string>
+    <string name="pitch_high">High</string>
+    <string name="pitch_very_high">Very high</string>
+    <string name="count">Count</string>
+    <string name="no_voice">No voice is installed for this language.</string>
+
+    <!-- The info page. %s is the name of the app, the version and the author. -->
+    <string name="about">About %s</string>
+    <string name="version">Version %s</string>
+    <string name="made_by">By %s</string>
+    <string name="made_with_ai">Made with AI</string>
+    <string name="license">Free software under the GPL 3.0</string>
+    <string name="back">Back</string>
+
+    <!-- The following texts are spoken, for example "one hour and 15 minutes left" -->
+    <plurals name="hours">
+        <item quantity="one">one hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">one minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <string name="hours_and_minutes">%1$s and %2$s</string>
+    <string name="left">%s left</string>
+    <string name="finished">Time is up</string>
+</resources>

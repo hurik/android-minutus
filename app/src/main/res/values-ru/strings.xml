@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Russian has several plural forms: 1 минута, 2 минуты, 5 минут -->
+<resources>
+    <string name="timer">Таймер</string>
+    <string name="stopwatch">Секундомер</string>
+    <string name="start">Старт</string>
+    <string name="pause">Пауза</string>
+    <string name="reset">Сброс</string>
+    <string name="delete">Удалить</string>
+    <string name="shortcut_hint">Удерживайте, чтобы сохранить заданное время</string>
+    <string name="elapsed_time">Прошедшее время</string>
+    <string name="time_left">Оставшееся время</string>
+    <string name="speak">Объявлять время</string>
+    <string name="beep">Сигнал</string>
+    <string name="language">Язык</string>
+    <string name="off">Выкл.</string>
+    <string name="every_seconds">Каждые %d сек</string>
+    <string name="every_minute">Каждую минуту</string>
+    <string name="every_minutes">Каждые %d мин</string>
+    <string name="voice">Голос</string>
+    <string name="default_voice">По умолчанию</string>
+    <string name="test">Тест</string>
+    <string name="sound">Звук</string>
+    <string name="sound_beep">Писк</string>
+    <string name="sound_bell">Колокол</string>
+    <string name="sound_ding">Динь</string>
+    <string name="sound_wood">Дерево</string>
+    <string name="sound_digital">Цифровой</string>
+    <string name="pitch">Тон</string>
+    <string name="pitch_very_low">Очень низкий</string>
+    <string name="pitch_low">Низкий</string>
+    <string name="pitch_medium">Средний</string>
+    <string name="pitch_high">Высокий</string>
+    <string name="pitch_very_high">Очень высокий</string>
+    <string name="count">Количество</string>
+    <string name="no_voice">Для этого языка не установлен голос.</string>
+    <string name="about">О приложении %s</string>
+    <string name="version">Версия %s</string>
+    <string name="made_by">Автор: %s</string>
+    <string name="made_with_ai">Создано с помощью ИИ</string>
+    <string name="license">Свободное ПО под лицензией GPL 3.0</string>
+    <string name="back">Назад</string>
+
+    <!-- The following texts are spoken, for example "one hour and 15 minutes left" -->
+    <plurals name="hours">
+        <item quantity="one">%d час</item>
+        <item quantity="few">%d часа</item>
+        <item quantity="many">%d часов</item>
+        <item quantity="other">%d часа</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d минута</item>
+        <item quantity="few">%d минуты</item>
+        <item quantity="many">%d минут</item>
+        <item quantity="other">%d минуты</item>
+    </plurals>
+    <string name="hours_and_minutes">%1$s %2$s</string>
+    <string name="left">Ещё %s</string>
+    <string name="finished">Время вышло</string>
+</resources>

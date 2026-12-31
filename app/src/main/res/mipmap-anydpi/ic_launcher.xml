@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app icon on the home screen: a white background and the symbol with some margin -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background>
+        <color android:color="#FFFFFF" />
+    </background>
+    <foreground>
+        <inset android:drawable="@drawable/ic_timer" android:inset="24%" />
+    </foreground>
+    <!-- Single-color version for home screens with themed icons -->
+    <monochrome>
+        <inset android:drawable="@drawable/ic_timer" android:inset="24%" />
+    </monochrome>
+</adaptive-icon>

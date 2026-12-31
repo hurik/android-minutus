@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chinese has no plural, so there is only "other" -->
+<resources>
+    <string name="timer">计时器</string>
+    <string name="stopwatch">秒表</string>
+    <string name="start">开始</string>
+    <string name="pause">暂停</string>
+    <string name="reset">重置</string>
+    <string name="delete">删除</string>
+    <string name="shortcut_hint">长按可保存设定的时间</string>
+    <string name="elapsed_time">已用时间</string>
+    <string name="time_left">剩余时间</string>
+    <string name="speak">语音报时</string>
+    <string name="beep">提示音</string>
+    <string name="language">语言</string>
+    <string name="off">关闭</string>
+    <string name="every_seconds">每 %d 秒</string>
+    <string name="every_minute">每分钟</string>
+    <string name="every_minutes">每 %d 分钟</string>
+    <string name="voice">声音</string>
+    <string name="default_voice">默认</string>
+    <string name="test">试听</string>
+    <string name="sound">音色</string>
+    <string name="sound_beep">哔声</string>
+    <string name="sound_bell">钟声</string>
+    <string name="sound_ding">叮声</string>
+    <string name="sound_wood">木声</string>
+    <string name="sound_digital">电子音</string>
+    <string name="pitch">音调</string>
+    <string name="pitch_very_low">很低</string>
+    <string name="pitch_low">低</string>
+    <string name="pitch_medium">中</string>
+    <string name="pitch_high">高</string>
+    <string name="pitch_very_high">很高</string>
+    <string name="count">次数</string>
+    <string name="no_voice">尚未安装该语言的语音。</string>
+    <string name="about">关于 %s</string>
+    <string name="version">版本 %s</string>
+    <string name="made_by">作者：%s</string>
+    <string name="made_with_ai">使用 AI 制作</string>
+    <string name="license">基于 GPL 3.0 许可证的自由软件</string>
+    <string name="back">返回</string>
+
+    <!-- The following texts are spoken, for example "one hour and 15 minutes left" -->
+    <plurals name="hours">
+        <item quantity="other">%d 小时</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d 分钟</item>
+    </plurals>
+    <string name="hours_and_minutes">%1$s %2$s</string>
+    <string name="left">还剩 %s</string>
+    <string name="finished">时间到</string>
+</resources>
